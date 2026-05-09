@@ -1,0 +1,7 @@
+src/vendor/
+src/.env
+src/storage/app/images/*
+!src/storage/app/images/.gitkeep
+src/storage/framework/
+src/storage/logs/
+src/bootstrap/cache/
